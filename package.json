@@ -1,0 +1,21 @@
+{
+  "name": "tripsplit-student-poc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node scripts/check-build.mjs",
+    "test": "node --test test.mjs deployment.test.mjs",
+    "test:neon": "node --env-file-if-exists=.env --test neon.test.mjs"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "1.2.2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.1"
+  }
+}
